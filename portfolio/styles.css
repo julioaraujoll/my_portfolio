@@ -1,0 +1,139 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #333;
+}
+.title{
+    color: aliceblue;
+}
+* {
+  box-sizing: border-box;
+}
+.navbar{
+    position: fixed;
+}
+nav ul{
+    
+    text-transform: uppercase;
+    margin:0;
+    display:flex;
+    justify-content: flex-end;
+    list-style: none;
+    background-color: rgb(79, 79, 80);
+    color: #161616;
+    width: 100%;
+    height: 70px;
+    font-size: 110%;
+
+}
+#navbar{
+    position:fixed;
+    width: 100%;
+    z-index:1000;
+    top:0;
+    left:0;
+}
+nav a{
+    color:aliceblue;
+    text-decoration: none;
+    padding: 1px 15px;
+    display: block;
+    transition: 0.1s;
+    margin-top: 25px;
+}
+
+.welcome{
+    color: aliceblue;
+    justify-content: center;
+    padding: 40px 20px;
+    display: flex;
+    width: 100%;
+}
+@media (max-width: 768px) {
+    .welcome {
+        padding: 60px 20px;
+    }
+}
+
+.welcome:hover{
+    background-color: #1c1c1c;
+    
+    transition: 0.5s;
+}
+
+nav a:hover{
+    background-color: aliceblue;
+    color: #333;
+    border-radius: 5px;
+    padding: 8px;
+    transition: 0.5s;
+}
+.project-title{
+    text-decoration: none;
+    color:aliceblue;
+
+}
+h1{
+    text-align: center;
+    display: block;
+}
+#welcome-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-top: 70px;
+    min-height: calc(100vh-70px);
+}
+
+#welcome-section img {
+    margin-top: 20px;
+    border-radius: 10%;
+    width: 220px;
+}
+
+.project-card {
+    text-align: center;
+    padding: 40px;
+}
+
+.project-card img {
+    max-width: 300px;
+    border-radius: 50%;
+}
+
+#projects img{
+    margin-top: 20px;
+    border-radius:7%;
+    margin:10px;
+    width: 220px;
+}
+
+.projects:hover{
+    background-color: #1c1c1c ;
+    transition: 0.5s;
+}
+
+h2{
+    
+    color:aliceblue;
+    justify-content: center;
+    padding: 40px 20px;
+    display: flex;
+}
+.projects h2{
+    margin-top:10px;
+}
+
+
+.project-title p:hover{
+    background-color: #101010;
+    transition:0.5s;
+    text-decoration: none;
+}
+.projects h2{   
+    margin:10px;
+    margin-top: 10px;;
+}
+
+
